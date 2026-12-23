@@ -33,7 +33,7 @@ Never brand the product as "Flipper …" (trademark of Flipper Devices Inc.). Us
 - Firmware and app developers who want a **smoke test** that their build boots, navigates and doesn't crash — interactively and in CI.
 
 **Core user flow (the MVP must do exactly this):**
-1. User opens the emulator (directly, or from the Firmware Hub via a "Try in emulator" button: `<HUB_URL>` = https://vincenzo-esposit0.github.io/flipper-zero-firmware-hub/).
+1. User opens the emulator (directly, or from the Firmware Hub via a "Try in emulator" button: `<HUB_URL>` = https://esposito-vincenzo.it/flipper-zero-firmware-hub/).
 2. User loads a firmware: drag & drop a local file, OR the URL already carries it (`?fw=<url>`).
 3. The emulator "installs" it on a virtual device, boots it, and shows the real firmware's own LCD output.
 4. User navigates with keyboard / on-screen buttons / touch.
@@ -215,7 +215,7 @@ Detect and report, with timestamps in virtual time:
 - Input script format (YAML): steps like `wait_for_desktop`, `press: [down, ok]`, `long_press: back`, `wait: 2s`, `expect_screen: golden.png` (pixel-exact or tolerance), `expect_no_crash`.
 - Built-in **default smoke test**: boot → reach Desktop → open main menu → open each top-level app category → back out → no crash/hang.
 - Exit codes: 0 pass, 1 firmware failure, 2 emulator limitation hit, 3 usage error.
-- Publish a **GitHub Action** in `/action` (usable as `uses: vincenzo-esposit0/dryflash-FZ/action@v1`) that runs the smoke test on a firmware build artifact and comments the result on PRs, with the last screen as text and the screenshots in the run's artifact: GitHub's API cannot attach images to a comment (maintainer's decision, M6).
+- Publish a **GitHub Action** in `/action` (usable as `uses: esposito-vincenzo/dryflash-FZ/action@v1`) that runs the smoke test on a firmware build artifact and comments the result on PRs, with the last screen as text and the screenshots in the run's artifact: GitHub's API cannot attach images to a comment (maintainer's decision, M6).
 - Our own CI: build core + web, run unit/E2E tests, run the compatibility matrix nightly against the pinned + latest releases, publish `/compat`.
 
 ---
@@ -262,7 +262,7 @@ Detect and report, with timestamps in virtual time:
 
 ## 14. Questions to ask me before Milestone 1
 
-1. Custom domain, or the default GitHub Pages URL (`vincenzo-esposit0.github.io/dryflash-FZ`) for now?
+1. Custom domain, or the default GitHub Pages URL (`esposito-vincenzo.github.io/dryflash-FZ`) for now?
 2. Hosting: GitHub Pages or Cloudflare Pages? (Cloudflare makes the CORS proxy trivial.)
 3. Preact or Svelte for the UI?
 4. Which exact firmware versions to pin for the first compatibility matrix?

@@ -2,8 +2,8 @@
 import { version } from "../../package.json";
 import { getLocale, setLocale, tr, type Key } from "../i18n";
 
-const HUB = "https://vincenzo-esposit0.github.io/flipper-zero-firmware-hub/";
-const SOURCE = "https://github.com/vincenzo-esposit0/dryflash-FZ";
+const HUB = "https://esposito-vincenzo.it/flipper-zero-firmware-hub/";
+const SOURCE = "https://github.com/esposito-vincenzo/dryflash-FZ";
 
 export function SiteHeader() {
   const here = location.pathname.replace(/\/+$/, "") || "/";

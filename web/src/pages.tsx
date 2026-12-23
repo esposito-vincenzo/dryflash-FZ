@@ -155,7 +155,7 @@ export function AboutPage() {
       <h3>{tr("aboutCredits")}</h3>
       <p>
         {tr("aboutCreditsText")}{" "}
-        <a href="https://github.com/vincenzo-esposit0/dryflash-FZ/blob/main/CREDITS.md">CREDITS.md</a>
+        <a href="https://github.com/esposito-vincenzo/dryflash-FZ/blob/main/CREDITS.md">CREDITS.md</a>
       </p>
       </main>
       <SiteFooter />

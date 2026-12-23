@@ -11,7 +11,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
-const REPO = "vincenzo-esposit0/dryflash-FZ";
+const REPO = "esposito-vincenzo/dryflash-FZ";
 const BLOB = `https://github.com/${REPO}/blob/main`;
 const [outDir, ...flags] = process.argv.slice(2);
 if (!outDir) {

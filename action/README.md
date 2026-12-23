@@ -15,7 +15,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       # ... build your firmware ...
-      - uses: vincenzo-esposit0/dryflash-FZ/action@v1
+      - uses: esposito-vincenzo/dryflash-FZ/action@v1
         with:
           firmware: dist/f7-C/flipper-z-f7-update-local.tgz
 ```
