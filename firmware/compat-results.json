@@ -1,7 +1,7 @@
 {
   "$comment": "SPDX-License-Identifier: GPL-3.0-or-later. Written by scripts/compat-matrix.mjs in the nightly CI, never by hand. true = seen working, false = seen failing, null = could not run. `checked` is the last run that wrote this file.",
-  "checked": "2026-12-30",
-  "commit": "5bd8bc7",
+  "checked": "2027-01-01",
+  "commit": "655dc67",
   "results": {
     "official": {
       "boots": true,
@@ -42,8 +42,8 @@
   },
   "latest": {
     "unleashed": {
-      "version": "unlshd-098",
-      "url": "https://github.com/DarkFlippers/unleashed-firmware/releases/download/unlshd-098/flipper-z-f7-update-unlshd-098.tgz",
+      "version": "unlshd-099",
+      "url": "https://github.com/DarkFlippers/unleashed-firmware/releases/download/unlshd-099/flipper-z-f7-update-unlshd-099.tgz",
       "boots": true,
       "desktop": true,
       "apps": true,
